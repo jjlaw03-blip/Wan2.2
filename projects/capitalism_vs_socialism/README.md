@@ -48,6 +48,19 @@ music/              bed.mp3 (optional background music)
    Missing clips appear as labelled placeholder cards and missing narration
    as timed silence, so you can preview the edit at any stage.
 
+## Free version (no GPU, no credits)
+
+`make_free_video.py` makes the same 2-minute explainer without Wan2.2: animated
+motion graphics drawn with Pillow, narration from the offline Piper voice
+`en_US-ryan-high`, on-screen subtitles and a soft synthesized music bed. It runs
+on a plain CPU in a few minutes.
+
+```bash
+pip install piper-tts pillow numpy
+python projects/capitalism_vs_socialism/make_free_video.py      # -> capitalism_vs_socialism_free.mp4
+python projects/capitalism_vs_socialism/make_free_video.py --preview 13 31 62   # still frames only
+```
+
 ## Narration script
 
 **intro** (`narration/intro.wav`, shots 01–03)  
