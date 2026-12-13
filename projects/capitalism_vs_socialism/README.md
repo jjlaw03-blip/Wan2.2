@@ -48,6 +48,21 @@ music/              bed.mp3 (optional background music)
    Missing clips appear as labelled placeholder cards and missing narration
    as timed silence, so you can preview the edit at any stage.
 
+## Cartoon version (no GPU, no credits)
+
+`make_cartoon.py` is the fun one: Professor Lemon, a talking lemon in a graduation
+cap, explains both systems through two rival lemonade stands, a lemon grove
+everyone owns, a boom-and-bust roller coaster and more. Cartoon characters
+blink, bounce and lip-sync to the Piper narration, with synthesized pops,
+boings, dings and a marimba music bed. Fonts in `fonts/` are Luckiest Guy
+(Apache 2.0) and Fredoka (OFL 1.1).
+
+```bash
+pip install piper-tts pillow numpy
+python projects/capitalism_vs_socialism/make_cartoon.py         # -> capitalism_vs_socialism_cartoon.mp4
+python projects/capitalism_vs_socialism/make_cartoon.py --preview 25 47 92   # still frames only
+```
+
 ## Free version (no GPU, no credits)
 
 `make_free_video.py` makes the same 2-minute explainer without Wan2.2: animated
