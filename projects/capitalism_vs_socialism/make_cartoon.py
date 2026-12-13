@@ -485,7 +485,7 @@ def draw_intro(c, t, K):
     out = ease_io((t - K["out"]) / 0.6)
     for side, kk, col, label in ((-1, K["cap"], CAP, "CAPITALISM"), (1, K["soc"], SOC, "SOCIALISM")):
         tau = t - kk
-        if tau <= 0:
+        if tau <= 0 or out >= 1:
             continue
         drop = (1 - spring(tau, 9, 4.5)) * -650
         x = 960 + side * 610 + side * out * 900
@@ -523,9 +523,10 @@ def draw_cap(c, t, K):
     u = clamp((t - K["walk0"]) / (K["walk1"] - K["walk0"]))
     lx = lerp(-150, 520, ease_io(u))
     walking = 0 < u < 1
-    person(c, lx, 860, 1.0, "#FF6F59", SKINS[0], "#6B3E26", "pony", walk=t * 9 if walking else None,
-           hop=abs(math.sin(t * 9)) * 6 if walking else 0, mood="surprised" if K["wow"] <= t < K["wow"] + 2.2 else "happy",
-           blink=(t % 3.3) < 0.12, gaze=1 if t > K["max"] else 0, la=12, ra=12 + 20 * (t > K["lily"]) * math.sin(t * 2) ** 2)
+    if t >= K["walk0"]:
+        person(c, lx, 860, 1.0, "#FF6F59", SKINS[0], "#6B3E26", "pony", walk=t * 9 if walking else None,
+               hop=abs(math.sin(t * 9)) * 6 if walking else 0, mood="surprised" if K["wow"] <= t < K["wow"] + 2.2 else "happy",
+               blink=(t % 3.3) < 0.12, gaze=1 if t > K["max"] else 0, la=12, ra=12 + 20 * (t > K["lily"]) * math.sin(t * 2) ** 2)
     jars = [sum(1 for j, tc in enumerate(K["coins"]) if t > tc + 0.6 and j % 3 == 0),
             sum(1 for j, tc in enumerate(K["coins"]) if t > tc + 0.6 and j % 3 != 0)]
     s, al = pop_at(t, K["lily"])
