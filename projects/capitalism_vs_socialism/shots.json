@@ -1,0 +1,81 @@
+{
+  "title": "Capitalism vs. Socialism",
+  "model": "Wan2.2 T2V-A14B",
+  "clip_seconds": 5.0625,
+  "style_suffix": "cinematic documentary footage, 35mm film look, natural soft lighting, shallow depth of field, smooth steady camera movement, rich but realistic colors, high detail, no text, no logos",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "CAPITALISM vs. SOCIALISM",
+      "narration": "Two ideas have shaped the modern world more than almost any others: capitalism and socialism. Both promise prosperity. They just disagree on who should hold the keys.",
+      "shots": [
+        {"id": "01", "prompt": "Aerial drone shot at sunrise over a vast modern city of glass skyscrapers, morning mist drifting between the towers, the camera slowly pushes forward as golden light spreads across the rooftops"},
+        {"id": "02", "prompt": "Close-up of an old brass key resting on a weathered wooden table, two hands slowly reach toward it from opposite sides of the frame, dramatic warm side lighting, dust floating in the air"},
+        {"id": "03", "prompt": "A giant antique brass balance scale stands in a vast marble hall, one pan holds a pile of gold coins and the other holds a small wooden model house, the scale gently tips back and forth, beams of light fall through tall windows, slow orbiting camera"}
+      ]
+    },
+    {
+      "id": "capitalism",
+      "title": "CAPITALISM",
+      "narration": "Under capitalism, businesses and property are mostly privately owned. Prices are set by supply and demand, and people compete to build, sell, and earn. Profit is both the signal and the reward that tells resources where to go.",
+      "shots": [
+        {"id": "04", "prompt": "A small bakery owner unlocks the glass front door of their shop at dawn and sets trays of fresh golden bread in the window display, warm interior light spilling onto a quiet street, gentle handheld camera"},
+        {"id": "05", "prompt": "A busy stock exchange trading floor, traders in suits talk on phones and gesture at walls of glowing screens showing abstract colorful line charts, the camera glides slowly through the crowd"},
+        {"id": "06", "prompt": "Aerial shot of a huge shipping port, towering cranes lift colorful containers onto a massive cargo ship, trucks moving in lines below, bright midday sun, the camera slowly tracks sideways"},
+        {"id": "07", "prompt": "A lively shopping street full of people browsing storefronts and carrying shopping bags, street vendors selling fruit, a slow tracking shot moving down the sidewalk in warm afternoon light"}
+      ]
+    },
+    {
+      "id": "capitalism_debate",
+      "title": null,
+      "narration": "Supporters point to its track record: rapid innovation, consumer choice, and economic growth that has lifted billions out of poverty. Critics point to its downsides: inequality, boom and bust cycles, and markets that can ignore costs like pollution.",
+      "shots": [
+        {"id": "08", "prompt": "A young inventor in a cluttered garage workshop solders a circuit board under a desk lamp, tiny sparks and smoke curling up, then looks up with a satisfied smile, close-up, warm moody light"},
+        {"id": "09", "prompt": "Night aerial view of a sprawling megacity, district after district of lights switching on across the landscape, highways glowing with streams of traffic, the camera slowly pulls back to reveal the scale"},
+        {"id": "10", "prompt": "Slow vertical tilt from a luxury rooftop terrace with an infinity pool down to a dense crowded neighborhood of small tin-roofed houses directly below, late afternoon haze, strong visual contrast"},
+        {"id": "11", "prompt": "Industrial factory smokestacks pour thick gray smoke into an orange evening sky above a polluted river, silhouetted power lines, slow panning camera, somber muted atmosphere"}
+      ]
+    },
+    {
+      "id": "socialism",
+      "title": "SOCIALISM",
+      "narration": "Socialism starts from a different question. What if the major means of production, like factories, land, and key industries, were owned collectively, by workers or the state? The goal is to share wealth more evenly and guarantee basics like healthcare, housing, and education.",
+      "shots": [
+        {"id": "12", "prompt": "Inside a large factory hall, a group of workers in blue overalls stand around a long table and raise their hands together to vote, machinery in the background, warm light through high windows, slow push in"},
+        {"id": "13", "prompt": "Wide shot of endless golden wheat fields at sunset, a group of farmers harvest side by side while combine harvesters move in the distance, the camera slowly cranes upward"},
+        {"id": "14", "prompt": "A clean bright modern public hospital corridor, nurses and doctors in scrubs walk past, a nurse gently helps an elderly patient in a wheelchair, soft daylight, smooth dolly shot"},
+        {"id": "15", "prompt": "A bright public school classroom full of children eagerly raising their hands, a teacher points at simple drawings on a chalkboard, sunlight through large windows, gentle camera move across the desks"}
+      ]
+    },
+    {
+      "id": "socialism_debate",
+      "title": null,
+      "narration": "Supporters say it puts people before profit and reduces poverty and insecurity. Critics argue that central planning struggles to set prices, weakens incentives to innovate, and in its most authoritarian forms has concentrated power and limited freedom.",
+      "shots": [
+        {"id": "16", "prompt": "Volunteers in aprons serve hot meals to a line of smiling people in a warm community hall, steam rising from large pots, string lights overhead, hopeful mood, slow tracking shot"},
+        {"id": "17", "prompt": "A vast gray government office with endless rows of identical desks, clerks stamping tall stacks of paper forms under flickering fluorescent lights, slow dolly down the aisle, cold desaturated colors"},
+        {"id": "18", "prompt": "A long queue of people in heavy winter coats waits outside a shop on a snowy overcast day, through the window the shelves are nearly empty, muted colors, static wide shot with falling snow"},
+        {"id": "19", "prompt": "Low angle shot of a massive brutalist concrete government building with an enormous staircase, a single small figure slowly climbs the steps, gray overcast sky, imposing and cold atmosphere"}
+      ]
+    },
+    {
+      "id": "mixed",
+      "title": "MIXED ECONOMIES",
+      "narration": "In practice, almost no country is purely one or the other. Most are mixed economies: private markets alongside public services, safety nets, and regulation. The real debate is about the balance.",
+      "shots": [
+        {"id": "20", "prompt": "A modern public tram glides down a sunny city street lined with busy private cafes and shops, cyclists and pedestrians crossing, vibrant everyday life, the camera slowly pans with the tram"},
+        {"id": "21", "prompt": "A sunny public park where families picnic on the grass while food truck vendors serve customers along the path, children playing near a fountain, relaxed atmosphere, slow wide pan"},
+        {"id": "22", "prompt": "A giant antique brass balance scale in a vast marble hall, one pan holds gold coins and the other a small wooden model house, the scale settles perfectly level and still, warm light beams fall through tall windows, slow push in"}
+      ]
+    },
+    {
+      "id": "outro",
+      "title": null,
+      "narration": "So how much should the market decide, and how much should we decide together? That debate is far from over. Where would you draw the line?",
+      "shots": [
+        {"id": "23", "prompt": "A family of different generations sits around a kitchen table at dinner, having an animated friendly discussion, gesturing and laughing, warm lamp light, cozy home, slow push in"},
+        {"id": "24", "prompt": "Aerial drone shot at dusk over a vast modern city of glass skyscrapers, the city lights flicker on one by one as the sky turns deep blue, the camera slowly pulls back and rises into the clouds"}
+      ]
+    }
+  ]
+}
