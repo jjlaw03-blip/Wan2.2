@@ -1,0 +1,55 @@
+{
+  "model": "z_image (Higgsfield), 9:16, 1152x2048",
+  "prefix": "Claymation stop-motion film still.",
+  "suffix": "Handmade plasticine figures with visible fingerprints and tool marks, miniature set, cinematic moody lighting, shallow depth of field. No text, no logos, no watermark.",
+  "shots": [
+    {
+      "key": "keys/key_00.jpg",
+      "prompt": "A small Southern town street at dusk, rows of small wooden houses, power lines, cracked sidewalk, one orange streetlight just turning on. A little Black boy about 8 years old in a red hoodie sits alone on the porch steps of a small white house, chin in his hands, empty driveway."
+    },
+    {
+      "key": "keys/key_01.jpg",
+      "prompt": "Inside a small dim living room at night, a little Black boy about 8 years old in a red hoodie sits on the carpet staring up at an old boxy TV glowing blue, the screen showing flashy celebrities in limousines and diamonds. Behind him his tired mother in nurse scrubs stands in the kitchen doorway holding car keys, a wall clock showing late night."
+    },
+    {
+      "key": "keys/key_02.jpg",
+      "prompt": "Low angle. A tiny little Black boy with curly hair in a red hoodie stands on a sidewalk at night, seen from behind, looking up at an enormous glowing billboard above an old gas station. The billboard shows cartoonish clay figures with oversized sunglasses, giant gold chains, money and a shiny sports car, all made of plasticine."
+    },
+    {
+      "key": "keys/key_03.jpg",
+      "prompt": "A teenage Black boy in a red hoodie and jeans walks alone down a wet red brick street at night, hands in pockets, steam rising from a manhole, orange streetlights, graffiti on brick walls, puddle reflections."
+    },
+    {
+      "key": "keys/key_04.jpg",
+      "prompt": "A teenage Black boy in a red hoodie sits at a small desk in a cramped bedroom at night writing rhymes in a notebook under a warm desk lamp, crumpled paper balls, a cheap microphone and headphones, cassette tapes, posters on the walls, window with blue night outside."
+    },
+    {
+      "key": "keys/key_05.jpg",
+      "prompt": "A young Black man in his twenties with short hair wearing a red hoodie under a denim jacket performs on a tiny club stage under a single white spotlight, holding a microphone, eyes closed, haze in the air, silhouettes of a small crowd with raised hands in the foreground."
+    },
+    {
+      "key": "keys/key_06.jpg",
+      "prompt": "Inside a crowded nightclub, a glamorous young woman with long wavy hair in a gold sequin dress takes a selfie with a bright phone flash, friends around her holding up phones, camera flashes. In the background a young Black man in a red hoodie under a denim jacket watches her from the bar holding a cup."
+    },
+    {
+      "key": "keys/key_07.jpg",
+      "prompt": "Outside a nightclub at night, a young Black man in a red hoodie under a denim jacket reaches out his hand, but a glamorous young woman in a gold sequin dress walks away from him toward a red velvet rope and a wall of blinding paparazzi camera flashes, a black limousine waiting."
+    },
+    {
+      "key": "keys/key_08.jpg",
+      "prompt": "A glamorous young woman in a gold sequin dress sits alone on the floor of a lavish but empty penthouse apartment at night, her sad face lit by her phone screen covered in floating hearts, big window with city lights behind her, high heels kicked off beside her."
+    },
+    {
+      "key": "keys/key_09.jpg",
+      "prompt": "A young Black man in a red hoodie under a denim jacket sits alone on the hood of an old car parked on a hill at night, looking out over the glowing lights of a small town below, starry deep blue sky, wind in the grass."
+    },
+    {
+      "key": "keys/key_10.jpg",
+      "prompt": "Golden hour on a cracked neighborhood basketball court with a chain-net hoop, a young Black man in a red hoodie under a denim jacket kneels beside a little boy, guiding his arms as the boy shoots a basketball, other kids watching from a fence, small houses behind."
+    },
+    {
+      "key": "keys/key_11.jpg",
+      "prompt": "Night on the porch steps of a small white wooden house. A young Black man with curly hair in a red hoodie under a denim jacket sits beside a little Black boy with curly hair in a blue basketball jersey, both laughing and looking up at the stars, the boy holding a basketball, an orange streetlight glowing, fireflies floating."
+    }
+  ]
+}
